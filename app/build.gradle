@@ -1,0 +1,20 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.vpn.proxy'
+    compilesdk 34
+    defaultConfig {
+        applicationId 'com.vpn.proxy'
+        versionCode 1
+        versionName '1.0'
+        minsdk 24
+        targetsdk 34
+    }
+    buildTypes {
+        release
+    }
+    compilesptions {
+        sourceCompatibility = '17'
+        targetCompatibility = '17'
+    }
+}
